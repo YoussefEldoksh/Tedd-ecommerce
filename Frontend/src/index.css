@@ -1,0 +1,72 @@
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://use.typekit.net/tui3kuj.css");
+@import url('https://api.fontshare.com/v2/css?f[]=panchang@400;500;600;700&display=swap');
+
+@font-face{
+  font-family: Panchang;
+  src:  url(./assets/fonts/Panchang-Semibold.ttf);
+}
+
+@font-face{
+  font-family: GeneralSans;
+  src:  url(./assets/fonts/GeneralSans-Light.ttf);
+}
+
+@font-face{
+  font-family: Gambetta;
+  src:  url(./assets/fonts/Gambetta-Regular.ttf);
+}
+
+
+@import "tailwindcss";
+
+@plugin 'tailwind-scrollbar';
+
+@layer base {
+
+    html {
+    scroll-behavior: smooth;
+  }
+
+  
+
+}
+
+@theme{
+  --font-montserrat: montserrat, "sans-serif";
+  --font-playfair-display: Playfair Display, "sans-serif";
+  --font-adobe-garamond-pro: adobe-garamond-pro, "sans-serif";
+  --font-panchang: panchang, "sans-serif";
+  --font-generalSans: generalSans, "sans-serif";
+  --font-JetBrains-Mono: JetBrains Mono, "sans-serif";
+  --font-Gambetta: Gambetta, "sans-serif";
+}
+
+
+.custom-scrollbar::-webkit-scrollbar {
+  background: transparent;
+  width: 1px;
+  height: 1px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+  height: 1px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: transparent;
+  height: 1px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: pink;
+  height: 1px;
+}
+
+/* Firefox scrollbar support */
+.custom-scrollbar {
+  scrollbar-color: pink transparent;
+  scrollbar-width: thin;
+}
