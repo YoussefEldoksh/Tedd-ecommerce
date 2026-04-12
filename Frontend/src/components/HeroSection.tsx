@@ -8,7 +8,7 @@ function HeroSection() {
   const isMobile = useIsMobile();
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden  ">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden rounded-b-4xl  ">
       <div className="absolute inset-0 overflow-hidden ">
         <video
           // src="/HeroSectionVideo.mp4"
@@ -34,24 +34,24 @@ function HeroSection() {
             duration: 0.5,
             scale: { type: "spring", visualDuration: 3, bounce: 0 },
           }}
-          className="absolute z-2  text-center "
+          className="absolute z-2  text-center  "
         >
-          <p className="uppercase text-white text-2xl font-montserrat ">
+          <p className="uppercase text-white text-2xl font-bold font-panchang ">
             Glossed Into Existence
           </p>
-          <p className="uppercase text-white text-4xl font-adobe-garamond-pro ">
+          <p className="uppercase text-white text-4xl font-bold font-panchang ">
             TEDD transforms your lip care
           </p>
-          <p className="uppercase text-white text-4xl font-adobe-garamond-pro ">
+          <p className="uppercase text-white text-4xl font-bold font-panchang ">
             routine into a holistic, sensory and
           </p>
-          <p className="uppercase text-white text-4xl font-adobe-garamond-pro ">
+          <p className="uppercase text-white text-4xl font-bold font-panchang ">
             mindful ritual thanks to its SEED
           </p>
-          <p className="uppercase text-white text-4xl font-montserrat ">
+          <p className="uppercase text-white text-4xl font-bold font-panchang ">
             BIOME COMPLEX™
           </p>
-          <p className="uppercase text-white text-4xl font-montserrat ">
+          <p className="uppercase text-white text-4xl font-bold font-panchang ">
             TECHNOLOGY.
           </p>
           <a href="">
@@ -73,29 +73,21 @@ function HeroSection() {
             duration: 3,
             scale: { type: "spring", visualDuration: 1, bounce: 0 },
           }}
-          className="absolute z-2  text-center "
+          className="absolute z-2  text-center bottom-35  "
         >
-          <p className="uppercase text-white text-2xl font-montserrat ">
+          <p className="uppercase text-white text-2xl font-extrabold font-panchang ">
             Glossed Into Existence
           </p>
-          <p className="uppercase text-white text-3xl font-adobe-garamond-pro ">
-            Yuumae transforms your
+          <p className="uppercase text-white text-xl font-panchang ">
+            Tedd transforms your
           </p>
-          <p className="uppercase text-white text-3xl font-adobe-garamond-pro ">
-            lip care routine into a
-          </p>
-          <p className="uppercase text-white text-3xl font-adobe-garamond-pro ">
-            holistic, sensory
-          </p>
-          <p className="uppercase text-white text-3xl font-adobe-garamond-pro ">
-            and mindful ritual
+          <p className="uppercase text-white text-xl font-panchang ">
+            lip care routine into a holistic ritual 
           </p>
 
-          <p className="text-white text-3xl font-montserrat ">BIOME COMPLEX™</p>
-          <p className="text-white text-3xl font-montserrat ">TECHNOLOGY.</p>
           <div className="w-full flex justify-center">
             <a href="">
-              <button className=" uppercase mt-5 text-xl bg-pink-300 py-5 px-8  font-montserrat flex items-center active:bg-black active:text-pink-300  transition-colors duration-100 ">
+              <button className=" uppercase mt-5 text-lg bg-pink-300 py-4 px-5  font-montserrat flex items-center  active:bg-black active:text-pink-300  transition-colors duration-100 ">
                 {" "}
                 {`discover ritual `}{" "}
                 <span className="ml-2">

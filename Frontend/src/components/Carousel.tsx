@@ -8,6 +8,8 @@ function Carousel({children : slides }) {
         const interval = setInterval(next, 3000);
         return () => clearInterval(interval);
     }, []);
+
+    
     const [curr, setCurr] = useState(0);
     const touchStartX = useRef(0);
     const touchEndX = useRef(0);
@@ -60,17 +62,19 @@ function Carousel({children : slides }) {
             </button>
         </div>
 
-        <div className='absolute top-4  w-full px-5'>
-          <div className='flex items-center justify-cenetr gap-2 justify-center w-full'>
+        <div className='absolute bottom-6  w-full px-5'>
+          <div className='flex items-center justify-cenetr gap-1 justify-center w-full'>
               {
                 slides.map((_,index) =>(
                   <div 
                     key={index}
                     className={`
-                    transition-all w-20 h-1   
-                    ${curr === index ? " bg-pink-300" : "bg-white"}
+                    transition-all w-30         
+                    ${curr === index ? " bg-pink-300 p-1" : "bg-white"}
                     `}
-                  />
+                  >
+                      {_}                      
+                  </div>
                 ))
               }
           </div>
